@@ -4,7 +4,7 @@ Which customers leave a telecom company, and how much money does it cost? I answ
 
 The data is the IBM Telco Customer Churn sample from Kaggle: 7,043 customers, 21 columns, one row per customer.
 
-![Dashboard](images/telco_dashboard.png)
+![Dashboard](image/telco_dashboard.png)
 
 ## What I found
 
@@ -39,4 +39,4 @@ The data is the IBM Telco Customer Churn sample from Kaggle: 7,043 customers, 21
 | `sql/` | Table script and the churn queries |
 | `sql/views/` | `CREATE VIEW` scripts used by Power BI |
 | `powerbi/` | Power BI dashboard file |
-| `images/` | Dashboard screenshot |
+| `image/` | Dashboard screenshot |
